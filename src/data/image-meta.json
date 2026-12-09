@@ -1,0 +1,897 @@
+{
+ "day-1": {
+  "w": 3648,
+  "h": 5472,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "day-2": {
+  "w": 3072,
+  "h": 4608,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "day-3": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "day-4": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "day-5": {
+  "w": 3949,
+  "h": 5924,
+  "ratio": 0.6666,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-balian": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-balinese": {
+  "w": 3793,
+  "h": 5690,
+  "ratio": 0.6666,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-cacao": {
+  "w": 3847,
+  "h": 5770,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-dance": {
+  "w": 1809,
+  "h": 2268,
+  "ratio": 0.7976,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-floating": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-flying": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-guidance": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-guided": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-hatha": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-herbal": {
+  "w": 1122,
+  "h": 1402,
+  "ratio": 0.8003,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-holistic": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-incense": {
+  "w": 762,
+  "h": 780,
+  "ratio": 0.9769,
+  "widths": [
+   480,
+   762
+  ]
+ },
+ "exp-lounge": {
+  "w": 1365,
+  "h": 2048,
+  "ratio": 0.6665,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-mandala": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-marigold": {
+  "w": 3871,
+  "h": 5807,
+  "ratio": 0.6666,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-melukat": {
+  "w": 1023,
+  "h": 1537,
+  "ratio": 0.6656,
+  "widths": [
+   480,
+   800,
+   1023
+  ]
+ },
+ "exp-mindful": {
+  "w": 3998,
+  "h": 5997,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-offerings": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-oil": {
+  "w": 1122,
+  "h": 1402,
+  "ratio": 0.8003,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-reiki": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-soundbath": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "exp-vinyasa": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   640,
+   1000,
+   1400,
+   2000
+  ]
+ },
+ "exp-yin": {
+  "w": 5920,
+  "h": 3947,
+  "ratio": 1.4999,
+  "widths": [
+   640,
+   1000,
+   1400,
+   2000
+  ]
+ },
+ "g-aerial-yoga-hammock-session": {
+  "w": 5851,
+  "h": 3901,
+  "ratio": 1.4999,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-authentic-balinese-nasi": {
+  "w": 4000,
+  "h": 2684,
+  "ratio": 1.4903,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-bali-coastal-beach-landscape": {
+  "w": 5215,
+  "h": 3477,
+  "ratio": 1.4999,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-balinese-brick-gate": {
+  "w": 4000,
+  "h": 3110,
+  "ratio": 1.2862,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-balinese-dance-performance": {
+  "w": 3648,
+  "h": 2354,
+  "ratio": 1.5497,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-balinese-flower-mandala-incense": {
+  "w": 4000,
+  "h": 2636,
+  "ratio": 1.5175,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-balinese-healer-spiritual-blessing": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-balinese-incense-blessing-ritual": {
+  "w": 5792,
+  "h": 3861,
+  "ratio": 1.5001,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-balinese-shrine-offering-ceremony": {
+  "w": 5891,
+  "h": 3927,
+  "ratio": 1.5001,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-balinese-spa-massage-treatment": {
+  "w": 3793,
+  "h": 2528,
+  "ratio": 1.5004,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-balinese-water-purification-ritual": {
+  "w": 3951,
+  "h": 2648,
+  "ratio": 1.4921,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-bedroom-suite-bali": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-candlelit-dining-lounge": {
+  "w": 5800,
+  "h": 3867,
+  "ratio": 1.4999,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-energy-healing-reiki": {
+  "w": 3917,
+  "h": 2772,
+  "ratio": 1.4131,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-essential-oil-aromatherapy-wellness": {
+  "w": 1448,
+  "h": 1086,
+  "ratio": 1.3333,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-floating-sound-healing-pool": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-garden-outdoor-lounge-bali": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-gourmet-breakfast-croissant-scrambled-eggs": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-heritage-bedroom-suite-interior": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-indoor-fitness-gym-studio": {
+  "w": 1448,
+  "h": 1086,
+  "ratio": 1.3333,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-luxury-bedroom-ensuite-bathtub": {
+  "w": 5790,
+  "h": 3860,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-luxury-suite-bathroom-interior": {
+  "w": 5897,
+  "h": 3931,
+  "ratio": 1.5001,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-meditation-instructor-lotus-pose": {
+  "w": 5743,
+  "h": 3829,
+  "ratio": 1.4999,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-mediterranean-courtyard-water-feature": {
+  "w": 5472,
+  "h": 3648,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-outdoor-dining-deck-chandeliers": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-poolside-gourmet-dining-spread": {
+  "w": 4000,
+  "h": 2667,
+  "ratio": 1.4998,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-restorative-yin-yoga-bolster-session": {
+  "w": 5724,
+  "h": 3816,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-sage-green-luxury-suite-interior": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-stone-pathway": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-swimming-pool-sun-loungers-bali": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-swimming-pool-villa-deck-loungers": {
+  "w": 4000,
+  "h": 4000,
+  "ratio": 1,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-swimming-pool-villa-retreat": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-traditional-balinese-gate": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-tropical-garden-pavilion-grounds": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-vintage-car-tour-bali": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-wooden-building": {
+  "w": 4608,
+  "h": 3072,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "g-yoga-class-instructor-bali": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   540,
+   900
+  ]
+ },
+ "hero-exterior": {
+  "w": 3648,
+  "h": 2443,
+  "ratio": 1.4932,
+  "widths": [
+   960,
+   1440,
+   1920,
+   2400
+  ],
+  "mobile": [
+   640,
+   1000
+  ]
+ },
+ "hero-pool": {
+  "w": 4608,
+  "h": 3072,
+  "ratio": 1.5,
+  "widths": [
+   960,
+   1440,
+   1920,
+   2400
+  ],
+  "mobile": [
+   640,
+   1000
+  ]
+ },
+ "hero-shrine": {
+  "w": 5873,
+  "h": 3915,
+  "ratio": 1.5001,
+  "widths": [
+   960,
+   1440,
+   1920,
+   2400
+  ],
+  "mobile": [
+   640,
+   1000
+  ]
+ },
+ "hero-studio": {
+  "w": 4608,
+  "h": 3072,
+  "ratio": 1.5,
+  "widths": [
+   960,
+   1440,
+   1920,
+   2400
+  ],
+  "mobile": [
+   640,
+   1000
+  ]
+ },
+ "icon-amenities": {
+  "w": 500,
+  "h": 500,
+  "ratio": 1,
+  "widths": [
+   96
+  ]
+ },
+ "icon-bathroom": {
+  "w": 500,
+  "h": 500,
+  "ratio": 1,
+  "widths": [
+   96
+  ]
+ },
+ "icon-bed": {
+  "w": 500,
+  "h": 500,
+  "ratio": 1,
+  "widths": [
+   96
+  ]
+ },
+ "icon-terrace": {
+  "w": 500,
+  "h": 500,
+  "ratio": 1,
+  "widths": [
+   96
+  ]
+ },
+ "icon-tv": {
+  "w": 500,
+  "h": 500,
+  "ratio": 1,
+  "widths": [
+   96
+  ]
+ },
+ "icon-view": {
+  "w": 500,
+  "h": 500,
+  "ratio": 1,
+  "widths": [
+   96
+  ]
+ },
+ "loc-hotel": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   640,
+   1000,
+   1400,
+   2000
+  ]
+ },
+ "loc-saybah": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   640,
+   1000,
+   1400,
+   2000
+  ]
+ },
+ "loc-shala": {
+  "w": 5832,
+  "h": 3888,
+  "ratio": 1.5,
+  "widths": [
+   640,
+   1000,
+   1400,
+   2000
+  ]
+ },
+ "logo-full": {
+  "w": 240,
+  "h": 291
+ },
+ "p-adam": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   400,
+   700,
+   1000
+  ]
+ },
+ "p-brian": {
+  "w": 5642,
+  "h": 3761,
+  "ratio": 1.5001,
+  "widths": [
+   640,
+   1000,
+   1400,
+   2000
+  ]
+ },
+ "p-jeroani": {
+  "w": 4000,
+  "h": 3200,
+  "ratio": 1.25,
+  "widths": [
+   640,
+   1000,
+   1400,
+   2000
+  ]
+ },
+ "p-jeromade": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   400,
+   700,
+   1000
+  ]
+ },
+ "p-joko": {
+  "w": 942,
+  "h": 1269,
+  "ratio": 0.7423,
+  "widths": [
+   400,
+   700,
+   942
+  ]
+ },
+ "p-ketut": {
+  "w": 1254,
+  "h": 1254,
+  "ratio": 1,
+  "widths": [
+   400,
+   700,
+   1000
+  ]
+ },
+ "p-koming": {
+  "w": 3401,
+  "h": 2550,
+  "ratio": 1.3337,
+  "widths": [
+   640,
+   1000,
+   1400,
+   2000
+  ]
+ },
+ "room-bedroom": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   640,
+   1000,
+   1400,
+   2000
+  ]
+ },
+ "room-cozy": {
+  "w": 6000,
+  "h": 4000,
+  "ratio": 1.5,
+  "widths": [
+   640,
+   1000,
+   1400,
+   2000
+  ]
+ },
+ "room-daybed": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   480,
+   800,
+   1100
+  ]
+ },
+ "room-tub": {
+  "w": 5790,
+  "h": 3860,
+  "ratio": 1.5,
+  "widths": [
+   640,
+   1000,
+   1400,
+   2000
+  ]
+ },
+ "welcome-blessing": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   640,
+   1000,
+   1600
+  ]
+ },
+ "who-meditation": {
+  "w": 4000,
+  "h": 6000,
+  "ratio": 0.6667,
+  "widths": [
+   640,
+   1000,
+   1600
+  ]
+ }
+}

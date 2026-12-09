@@ -1,0 +1,34 @@
+{
+  "site": "the-shaba-shala",
+  "originalUrl": "https://the-shaba-shala.com/",
+  "originalDomain": "the-shaba-shala.com",
+  "siteType": "single-page",
+  "industry": "hotel-yoga",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "aw-conqueror-didot (Adobe, domain-locked) -> Bodoni Moda", "allowed": ["Bodoni Moda"], "maxFamilies": 1 },
+  "colours": { "brand": ["#a58162", "#ebe7d7"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#13 Contemporary Editorial",
+    "supporting": ["#46 Tactile / Textural UI"],
+    "layout": ["#63 Split-Screen Layout", "#28 Bento Editorial"],
+    "interaction": ["#59 Kinetic Typography", "#73 Morphing UI"]
+  },
+  "notes": [
+    "User: no play/pause buttons, no slide numbers, gaps between tiles/sections <= 5px, crisp copy, logo font for whole site",
+    "Sticky header chosen because the single page has 7 menu anchors",
+    "Oct 2026 retreat dates are in the past (today 2026-12-09); itinerary shown without stale dates"
+  ]
+}

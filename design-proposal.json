@@ -1,0 +1,13 @@
+{
+  "site": "the-shaba-shala",
+  "industry": "hotel-yoga",
+  "style": { "primary": "#13 Contemporary Editorial", "supporting": ["#46 Tactile / Textural UI"], "layout": ["#63 Split-Screen Layout", "#28 Bento Editorial"], "interaction": ["#59 Kinetic Typography", "#73 Morphing UI"] },
+  "fonts": ["Bodoni Moda"],
+  "palette": ["#a47b5a", "#ebe7d7", "#f6f3ea", "#5e5a51"],
+  "hero": "full-bleed crossfading venue photos behind a centred SHB monogram lockup, Didone kinetic letter reveal, dates on a cream glass strip at the bottom edge",
+  "sections": ["monogram hero slideshow", "split welcome with who-it-is-for trio", "experience category switcher with morphing pill + 4-up shutter cards", "practitioner roster: name list + large portrait", "location expanding triptych panels", "rooms bento with original amenity icons", "journey day switcher with timetable + day photo", "three packages columns", "two-row counter-scrolling gallery", "dates + enquire + terms tabs", "compact espresso footer"],
+  "motifs": ["louvred wooden shutter reveal on images (vertical slats from the venue facade)", "faint SHB monogram watermark"],
+  "components": ["ShutterImage", "CategorySwitcher", "PractitionerRoster", "ExpandingTriptych", "DaySwitcher", "DualMarquee", "TermsTabs"],
+  "header": "sticky cream bar, monogram left, menu centre, enquire right",
+  "footer": "single compact espresso band with lockup, contact and sister properties"
+}

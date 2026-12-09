@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# originals, QA and audit output stay out of git (keeps Vercel storage small)
+/assets-original/
+/qa/
+/qa-*/
+/audit/screens/
+*.log
+
+# audit report is a deliverable, not part of the site
+/audit/
