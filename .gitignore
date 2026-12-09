@@ -49,3 +49,6 @@ next-env.d.ts
 
 # audit report is a deliverable, not part of the site
 /audit/
+
+.vercel
+.env*
